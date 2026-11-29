@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:53:06.282Z",
+  "generatedAt": "2026-11-29T09:54:42.717Z",
   "cities": [
     {
       "id": "losangeles",
@@ -19,15 +19,15 @@
       "id": "santiago",
       "name": "Santiago",
       "country": "Chile",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "london",
       "name": "London",
       "country": "United Kingdom",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "helsinki",
@@ -47,15 +47,15 @@
       "id": "berlin",
       "name": "Berlin",
       "country": "Germany",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "milan",
       "name": "Milan",
       "country": "Italy",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "warsaw",
@@ -68,22 +68,22 @@
       "id": "istanbul",
       "name": "Istanbul",
       "country": "Türkiye",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "dubai",
       "name": "Dubai",
       "country": "United Arab Emirates",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "abudhabi",
       "name": "Abu Dhabi",
       "country": "United Arab Emirates",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "riyadh",
@@ -103,43 +103,43 @@
       "id": "delhi",
       "name": "Delhi",
       "country": "India",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "mumbai",
       "name": "Mumbai",
       "country": "India",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "beijing",
       "name": "Beijing",
       "country": "China",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "shanghai",
       "name": "Shanghai",
       "country": "China",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "shenzhen",
       "name": "Shenzhen",
       "country": "China",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "guangzhou",
       "name": "Guangzhou",
       "country": "China",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "hongkong",
@@ -152,29 +152,29 @@
       "id": "seoul",
       "name": "Seoul",
       "country": "South Korea",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "tokyo",
       "name": "Tokyo",
       "country": "Japan",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "bangkok",
       "name": "Bangkok",
       "country": "Thailand",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "jakarta",
       "name": "Jakarta",
       "country": "Indonesia",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     },
     {
       "id": "singapore",
@@ -187,8 +187,8 @@
       "id": "taipei",
       "name": "Taipei",
       "country": "Taiwan",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "error": null
     }
   ]
 }
