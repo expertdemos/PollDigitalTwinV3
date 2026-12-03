@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:54:16.470Z",
+  "generatedAt": "2026-12-03T15:39:26.639Z",
   "cities": [
     {
       "id": "losangeles",
@@ -19,8 +19,8 @@
       "id": "santiago",
       "name": "Santiago",
       "country": "Chile",
-      "ok": true,
-      "error": null
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "id": "london",
